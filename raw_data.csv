@@ -1,0 +1,9 @@
+customer_id,name,email,age,city,join_date,purchase_amount
+C001,  anita kumar ,ANITA@GMAIL.COM,21, chennai ,2026-01-05,1500.50
+C002,Rahul,, twenty ,COIMBATORE,05/02/2026,900
+C003,Meena,meena@gmail.com,,madurai,2026/03/10,1200
+C004,Karthik,KARTHIK@MAIL.COM,24,,2026-04-12,800
+C001,  anita kumar ,ANITA@GMAIL.COM,21, chennai ,2026-01-05,1500.50
+C005,Priya,priya@mail.com,22,Trichy,invalid-date,
+C006,  siva  ,SIVA@GMAIL.COM,23, coimbatore ,2026-06-01,1100
+C007,Divya,divya@gmail.com,21,CHENNAI,2026-07-15,1000
